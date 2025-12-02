@@ -1,0 +1,38 @@
+-----------------------------------------
+problematica: empresa mexicana realiza manualmente la conversion de euros y/o dolares a pesos mexicanos mediante sus empleados
+Lo cual genera muchas perdidas para la empresa
+-----------------------------------------
+
+-----------------------------------------
+Algoritmo:
+1- solicitar al usuario el tipo de moneda que desea convertir
+2- solicitar al usuario la cantidad de dinero que resulta de la conversion de la moneda a pesos mexicanos
+3- realizar la conversion utilizando el tipo de cmabio correspondiente
+4- devolverle al usuario la cantidad de dinero que resulta de la conversion
+-----------------------------------------
+
+-----------------------------------------
+pseudocodigo:
+
+Inicio
+    #paso 1:definir el valor de los tc
+    definir tipo_cambio_eur_a_mxn = 23.70
+    definir tipo-cambio_usd_a_mxn = 20.75
+
+    #paso 2: solicitar al usuario la moneda que desea convertir
+    mostrar mensaje: "ingrese la moneda que desea convertir"
+
+    #paso 3: solicitar al usuario el monto que desea convertir
+    mostrar mensaje: "ingrese el monto a convertir: "
+
+    #paso 4: realizar la conversion utilizando el tc correspondiente
+    si tipo_conversion == "EUR"
+        Calcular resultado = monto_a_convertir * tipo_cambio_eur_a_mxn
+        Mostrar "El resultado de la conversion de EUR a MXN es: ", resultado
+    SINO si tipo_conversion == "USD"
+        Calcular resultado = monto_a_convertir * tipo_cambio_usd_a_mxn
+        Mostrar "El resultado de la conversion de USD a MXN es: ", resultado
+    SINO
+        mostrar: "No esta disponible este tipo de conversion actualmente"
+
+FIN
